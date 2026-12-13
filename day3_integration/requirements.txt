@@ -1,0 +1,5 @@
+numpy
+opencv-python-headless
+onnxruntime
+requests
+paho-mqtt>=2,<3

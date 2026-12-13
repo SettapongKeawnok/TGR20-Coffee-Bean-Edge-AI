@@ -1,0 +1,26 @@
+# Outputs and local results
+outputs/
+results/
+runs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (competition images are not redistributed)
+data/
+dataset*/
+test/
+*.zip
+
+# Secrets
+.env
+
+# Editors / OS
+.history/
+.vscode/
+Thumbs.db
+.DS_Store
